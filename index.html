@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+    <head>
+        <title>animation test</title>
+        <style>
+             body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background-color:white;
+      position: relative;
+      /* overflow: hidden; prevents scrollbar when ball moves */
+    }
+            div{
+                height:700px;
+                width:700px;
+                 background-image:url('https://m.media-amazon.com/images/I/51rCXKaVGTL.jpg');
+                  background-size: contain;
+                 position:absolute;
+                animation-name:footballAnime;
+                animation-duration: 2s;
+                animation-timing-function:ease-in-out;
+                animation-delay:0s;
+                animation-iteration-count:infinite;
+                animation-direction:reverse;
+            } 
+                @keyframes footballAnime{
+                    0%{
+                        top:0px;
+                    }
+                    50%{
+                        top:500px;
+                    }
+                    100%{
+                        top:0px;
+                    }
+                   
+                }
+            
+        </style>
+    </head>
+    <body>
+         <div>
+        </div>
+    </body>
+</html>
